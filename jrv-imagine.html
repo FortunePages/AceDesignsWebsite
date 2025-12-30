@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <title>JRV ARCHITECTURE — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>JRV ARCHITECTURE</h1>
+        <p class="tagline">Architectural Portfolio — Show your completed projects</p>
+      </div>
+      <nav class="header-cta">
+        <a class="btn" href="index.html">Home</a>
+        <a class="btn" href="#portfolio">Portfolio</a>
+        <a class="btn" href="#contact">Contact</a>
+        <a class="btn" href="#message">Message</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:18px;">
+    <section id="intro" class="about">
+      <h2>JRV ARCHITECTURE — Architecture & Interior Design</h2>
+      <p>We design functional, beautiful spaces that help local businesses and homeowners meet their goals. Whether you need a complete home renovation, a retail facelift to attract customers, or an efficient office layout to boost productivity, JRV ARCHITECTURE brings practical design, technical know‑how, and local construction experience to every project.</p>
+      <p><strong>Why clients choose JRV ARCHITECTURE</strong></p>
+      <ul>
+        <li><strong>Proven results:</strong> Projects delivered on time and on budget with clear buildable drawings.</li>
+        <li><strong>Hands-on guidance:</strong> We coordinate with contractors and suppliers so you get the finish you expect.</li>
+        <li><strong>Thoughtful design:</strong> We focus on natural light, durable materials, and user-friendly layouts.</li>
+      </ul>
+      <p class="note">[EDITABLE: Replace this intro with your sister's short bio or mission statement]</p>
+      <div style="margin-top:8px;">
+        <a class="btn btn-primary" href="#message">Book a Free Consultation</a>
+        <a class="btn" id="jrv-wa-top" href="#">Message via WhatsApp</a>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <h3>Project Gallery</h3>
+      <div class="portfolio-grid">
+        <div class="project-card">
+          <img src="picture/shelby-nyc-apartment-bedroom-0919-1466dcc09fd44cf7ad54889d45b085e7.jpg" alt="Sample project" />
+          <h4>Residential Remodel — Lopez Residence</h4>
+          <p class="muted">Location: Cebu City • Year: 2023 • Scope: Interior redesign, kitchen & living area</p>
+          <p class="note">[EDITABLE: Replace title, location, year, scope and images with your project details]</p>
+        </div>
+        <div class="project-card">
+          <img src="picture/0x0.jpg.webp" alt="Sample project" />
+          <h4>Co-working Office Fit-out — Mercado Space</h4>
+          <p class="muted">Location: Mandaue • Year: 2022 • Scope: Office layout, lighting, modular desks</p>
+          <p class="note">[EDITABLE: Add client testimonial or short technical detail here]</p>
+        </div>
+        <div class="project-card">
+          <img src="picture/111LexowAve_Aug18-1074.jpg-2.webp" alt="Sample project" />
+          <h4>Facade Refresh — Belen Bakery</h4>
+          <p class="muted">Location: Lapu-Lapu • Year: 2024 • Scope: Exterior cladding, signage, lighting</p>
+          <p class="note">[EDITABLE: Replace with before/after images and short results (e.g., increased foot traffic by %)]</p>
+        </div>
+      </div>
+
+      <div class="upload-area">
+        <label class="upload-label">Upload your project images to preview how your portfolio will look (preview only — files are not uploaded to a server)
+          <input id="jrv-upload" type="file" accept="image/*" multiple />
+        </label>
+        <div id="jrv-previews" class="previews"></div>
+        <p class="note">[EDITABLE: If you want real uploads saved to a server, we can add a backend. Ask me to add upload + gallery saving]</p>
+      </div>
+
+      <section class="testimonials" style="margin-top:14px;">
+        <h4>What our clients say</h4>
+        <div class="services-grid">
+          <div class="service-card">“JRV transformed our shopfront — we saw more walk-ins within two weeks.”<br/><strong>— Maria Santos, Belen Bakery</strong></div>
+          <div class="service-card">“Clear drawings and smooth coordination with contractors. Highly recommended.”<br/><strong>— Carlo Dela Cruz, Lopez Residence</strong></div>
+          <div class="service-card">“Professional, practical, and fast. The office redesign improved workflow instantly.”<br/><strong>— Anna Mercado, Mercado Space</strong></div>
+        </div>
+      </section>
+
+      <section class="process" style="margin-top:14px;">
+        <h4>Our Process</h4>
+        <ol>
+          <li><strong>Free consult:</strong> We discuss goals, budget, and timeline (online or on-site).</li>
+          <li><strong>Design & approval:</strong> Concept sketches, 2–3 revisions, and a final design package.</li>
+          <li><strong>Build support:</strong> Construction drawings, contractor coordination, and site visits as needed.</li>
+        </ol>
+        <p class="note">[EDITABLE: Add or change process steps to match your workflow]</p>
+      </section>
+    </section>
+
+    <section id="message" class="contact" style="margin-top:18px;">
+      <h3>Client Inquiry — Ready to talk?</h3>
+      <p>If a client wants to hire JRV ARCHITECTURE, ask them to include a short brief so you can respond faster. Useful information to request: project type, estimated budget, preferred start date, and location. The form below will compose an email with the details; replace the recipient email with your business email.</p>
+      <form id="jrv-message-form" class="contact-form" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="jrv-message-form" />
+        <p style="display:none;">
+          <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+        </p>
+        <label>Name<input name="name" required placeholder="Full name" /></label>
+        <label>Company / Project name<input name="company" placeholder="Optional" /></label>
+        <label>Phone / WhatsApp<input name="phone" required placeholder="e.g., +63 912 345 6789" /></label>
+        <label>Project type<select name="type">
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Interior</option>
+          <option>Landscape</option>
+          <option>Other</option>
+        </select></label>
+        <label>Estimated budget (optional)<input name="budget" placeholder="₱" /></label>
+        <label>Preferred start date<input name="start" type="date" /></label>
+        <label>Project details<textarea name="details" placeholder="Brief description, requirements, and any attachments you will send"></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <a class="btn" id="jrv-wa" href="#">Message via WhatsApp</a>
+            <a class="btn" href="tel:+639954731246">Call: +63 995 473 1246</a>
+          </div>
+        <p class="note">[EDITABLE: Change the mailto address in the JS to your sister's email; change WhatsApp phone in the script to her number]</p>
+      </form>
+    </section>
+
+    <section id="contact" class="about" style="margin-top:18px;">
+      <h3>Other Needs & Ideas</h3>
+      <ul>
+        <li>Portfolio categories (Residential, Commercial, Interior)</li>
+        <li>Project case studies with before/after images</li>
+        <li>Client testimonials and project timelines</li>
+        <li>Downloadable PDF brochures or design packages</li>
+        <li>Optional booking/consultation form and pricing packages</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> JRV ARCHITECTURE</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Small page-specific JS: wire upload preview and message form
+    document.addEventListener('DOMContentLoaded', function(){
+      var upload = document.getElementById('jrv-upload');
+      var previews = document.getElementById('jrv-previews');
+      if(upload && previews){
+        upload.addEventListener('change', function(e){
+          var files = Array.from(e.target.files || []);
+          files.forEach(function(f){
+            if(!f.type.startsWith('image/')) return;
+            var reader = new FileReader();
+            var wrap = document.createElement('div'); wrap.className='preview';
+            var btn = document.createElement('button'); btn.className='remove'; btn.textContent='×';
+            btn.addEventListener('click', function(){ wrap.remove(); });
+            reader.onload = function(ev){ var img = document.createElement('img'); img.src = ev.target.result; wrap.appendChild(img); wrap.appendChild(btn); previews.appendChild(wrap); };
+            reader.readAsDataURL(f);
+          });
+          upload.value = '';
+        });
+      }
+
+      var waLink = document.getElementById('jrv-wa');
+      var waTop = document.getElementById('jrv-wa-top');
+      var phone = '639954731246'; // JRV Architecture WhatsApp (no +)
+      var waUrl = 'https://wa.me/'+phone;
+      if(waLink){ waLink.href = waUrl; waLink.target = '_blank'; }
+      if(waTop){ waTop.href = waUrl; waTop.target = '_blank'; }
+
+      var form = document.getElementById('jrv-message-form');
+      if(form){
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+          var data = new FormData(form);
+          var subject = 'Client inquiry from ' + (data.get('name') || 'Website');
+          var body = 'Name: '+data.get('name')+'\nCompany: '+data.get('company')+'\nPhone: '+data.get('phone')+'\n\nProject type: '+data.get('type')+'\nEstimated budget: '+data.get('budget')+'\nPreferred start: '+data.get('start')+'\n\nProject details:\n'+data.get('details');
+          var mailto = 'mailto:ttianmimi@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+          window.location.href = mailto;
+        });
+      }
+    });
+  </script>
+</body>
+</html>

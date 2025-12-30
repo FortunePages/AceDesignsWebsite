@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rental Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 id="business-name">Your Service Co.</h1>
+        <p class="tagline">Fast. Reliable. Local — Websites for service businesses</p>
+      </div>
+      <nav class="header-cta">
+        <a class="btn btn-primary" href="#contact">Get Your Website</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h2>Create a professional website for your service business</h2>
+        <p class="lead">Perfect for cleaning, repair, laundry, plumbing, electrical and other local services. Ready-to-use, mobile-friendly, and easy to edit.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request Setup</a>
+          <a class="btn" href="#packages">See Packages</a>
+        </div>
+        <ul class="benefits">
+          <li>Fast setup — get online in 24–48 hours</li>
+          <li>Mobile-friendly & SEO-ready</li>
+          <li>Monthly support & updates available</li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <img src="picture/111LexowAve_Aug18-1074.jpg-2.webp" alt="Service example" />
+      </div>
+    </div>
+  </section>
+
+  <section class="services container">
+    <h3>Services</h3>
+    <div class="services-grid">
+      <div class="service-card">🧹 <strong>Cleaning Services</strong><p>Residential and commercial cleaning packages.</p></div>
+      <div class="service-card">🔧 <strong>Repairs & Maintenance</strong><p>Quick, dependable repair services for homes and businesses.</p></div>
+      <div class="service-card">🔌 <strong>Electrical & Plumbing</strong><p>Licensed professionals for installations and fixes.</p></div>
+      <div class="service-card">🧺 <strong>Laundry & Dryclean</strong><p>Pickup & delivery options available.</p></div>
+    </div>
+  </section>
+
+  <section id="packages" class="packages container">
+    <h3>Website Packages</h3>
+    <div class="package-grid">
+      <div class="package">
+        <h4>Basic</h4>
+        <p class="price">₱500 / month</p>
+        <ul>
+          <li>1-page site</li>
+          <li>Contact & map</li>
+          <li>Monthly updates (1)</li>
+        </ul>
+      </div>
+      <div class="package featured">
+        <h4>Standard</h4>
+        <p class="price">₱1,200 / month</p>
+        <ul>
+          <li>Up to 5 pages</li>
+          <li>Photo gallery & testimonials</li>
+          <li>Monthly updates (3)</li>
+        </ul>
+      </div>
+      <div class="package">
+        <h4>Premium</h4>
+        <p class="price">₱2,000 / month</p>
+        <ul>
+          <li>Custom design</li>
+          <li>Online booking / forms</li>
+          <li>Priority support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio container">
+    <h3>JRV ARCHITECTURE — Sample Portfolio</h3>
+    <p>View a live sample portfolio made for architects. Click the card below to open the full JRV ARCHITECTURE sample page with project details, photos, testimonials, and contact options.</p>
+
+    <div class="project-card" style="display:flex;align-items:center;gap:12px;padding:12px;">
+      <img src="picture/111LexowAve_Aug18-1074.jpg-2.webp" alt="JRV sample thumbnail" style="width:140px;height:90px;object-fit:cover;border-radius:6px;" />
+      <div style="flex:1;">
+        <h4 style="margin:0 0 6px 0;">JRV ARCHITECTURE — Portfolio Preview</h4>
+        <p style="margin:0 0 8px 0;color:#444;">A ready-to-use portfolio showcasing residential, commercial, and façade projects. Click to see full project pages and contact the architect.</p>
+        <a class="btn btn-primary" href="jrv-imagine.html">Open JRV ARCHITECTURE sample page</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <h3>About / Why Choose Us</h3>
+    <p>We specialize in creating simple, professional websites for local service businesses. We handle setup, hosting (optional), and monthly maintenance so you can focus on customers.</p>
+    <ul class="about-list">
+      <li>Local support and fast turnaround</li>
+      <li>Affordable monthly plans</li>
+      <li>Optimized for mobile and search</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact container">
+    <h3>Contact / Request Website</h3>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>📞 Phone: <a href="tel:+639064544620">+63 906 454 4620</a></p>
+        <p>📧 Email: <a href="mailto:rolynkiunisala@gmail.com">rolynkiunisala.com</a></p>
+        <p>📍 Location: Cebu City</p>
+        <p>Or send a message via WhatsApp using the floating button.</p>
+      </div>
+      <form id="request-form" class="contact-form" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="request-form" />
+        <p style="display:none;">
+          <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+        </p>
+        <label>Full name<input name="name" required /></label>
+        <label>Business name<input name="business" /></label>
+        <label>Service type
+          <select name="service">
+            <option>Cleaning</option>
+            <option>Repairs</option>
+            <option>Electrical / Plumbing</option>
+            <option>Laundry</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Phone or WhatsApp<input name="phone" required /></label>
+        <label>Message<textarea name="message"></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send Request</button>
+          <a class="btn" href="mailto:email@example.com">Email Us</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Service Co. — Built for local businesses</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button (change phone in script.js) -->
+  <button id="whatsapp-btn" class="whatsapp-btn">💬 WhatsApp</button>
+
+</body>
+</html>
